@@ -34,22 +34,22 @@ public class DN03_63250084 {
 	    if (w-fillX < cokoladicaSize && h-fillY < cokoladicaSize) return new long[4];
 	    
 	    if (!smoZeZacel) {
-			System.out.println(w - fillX + " " + (h - fillY));
+			//System.out.println(w - fillX + " " + (h - fillY));
 			if (w - fillX < cokoladicaSize || h - fillY < cokoladicaSize) return new long[4];
 
 	        cokoladice += (w/cokoladicaSize)*(h/cokoladicaSize);
-	        System.out.printf("Colokadic velikosti %d smo jih dal %d, (%d*%d)%n", cokoladicaSize, cokoladice, w - fillX, h - fillY);
+	        //System.out.printf("Colokadic velikosti %d smo jih dal %d, (%d*%d)%n", cokoladicaSize, cokoladice, w - fillX, h - fillY);
 	    
 	        return new long[]{cokoladice, w / cokoladicaSize * cokoladicaSize, h / cokoladicaSize * cokoladicaSize, 1};
 	    }
 	    
 	    cokoladicePoX = w - fillX >= cokoladicaSize ? h/cokoladicaSize : 0;
-	    System.out.println("po dolgač: " + cokoladicePoX);
+	    //System.out.println("po dolgač: " + cokoladicePoX);
 	    cokoladicePoY = h - fillY >= cokoladicaSize ? w/cokoladicaSize : 0;
-	    System.out.println("po višin: " + cokoladicePoY);
+	    //System.out.println("po višin: " + cokoladicePoY);
 	    cokoladice = cokoladicePoX > 0 && cokoladicePoY > 0 ? cokoladicePoX + cokoladicePoY - 1 : cokoladicePoX + cokoladicePoY;
 	    
-	    System.out.printf("Colokadic velikosti %d smo jih dal %d, (%d*%d)%n", cokoladicaSize, cokoladice, w - fillX, h - fillY);
+	    //System.out.printf("Colokadic velikosti %d smo jih dal %d, (%d*%d)%n", cokoladicaSize, cokoladice, w - fillX, h - fillY);
 
 		//if (w-fillX % cokoladicaSize == 0) return new long[]{cokoladice, cokoladicePoY*cokoladicaSize, cokoladicaSize};
 		//if (h-fillY % cokoladicaSize == 0) return new long[]{cokoladice, cokoladicaSize, co};
