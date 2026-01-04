@@ -19,5 +19,14 @@ public class Test {
         System.err.println(succ.steviloHranjenj());
         System.err.println(plazko.steviloHranjenj());
         System.err.println(bobo.steviloHranjenj());
+
+        bor.preganja(zvav);
+        plazko.preganja(bobo);
+        plazko.preganja(bobo);
+
+        System.out.println();
+
+        System.out.println(plazko.steviloPreganjanj(zvav));
+        System.out.println(bor.steviloPreganjanj(zvav));
     }
 }
